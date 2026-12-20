@@ -1,5 +1,5 @@
 # ESP32-2x-INA228---batterry-discharge-capacity-meter
-The corrected code, `merac_kapacity_fixed.ino`, along with both updated 2-page PDF documents, are attached above.
+The corrected code, `merac_kapacity_fixed.ino`, along with both updated 2-page PDF documents (`esp32-algoritmus.pdf` and `esp32-schema.pdf`), are attached above.
 
 All pins (GPIO21/22, 13, 15, 12, 32), I²C addresses (0x3C, 0x41, 0x45), the 200 µΩ shunt, LED polarity, and display layout remain unchanged; you can upload the code directly to your existing hardware (the syntax checked out with no errors or warnings—you can perform the actual compilation in the Arduino IDE).
 
